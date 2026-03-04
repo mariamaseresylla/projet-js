@@ -36,10 +36,22 @@ console.log(`Q4 - example2(numbers, 5) : ${example2(numbers, 5)}`);
 /*********************************************/
 
 
-
 /********** EXERCICE 2 ***********************/
 console.log(` *** EXERCICE 2 *** `);
 
+// Q1
+/**
+ * return the list of name
+ */
+console.log(persons.map( elt =>elt.name))
+
+
+//Q2
+//print the first letter of the name on the person
+console.log(persons.map( elt =>elt.name[0].toUpperCase()))
+
+//Q3
+console.log(persons.map( elt =>elt.name[0].toUpperCase()))
 
 /*********************************************/
 
