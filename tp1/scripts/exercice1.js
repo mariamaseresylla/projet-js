@@ -43,15 +43,19 @@ console.log(` *** EXERCICE 2 *** `);
 /**
  * return the list of name
  */
-console.log(persons.map( elt =>elt.name))
+console.log(persons.map( elt =>elt.name));
 
 
 //Q2
 //print the first letter of the name on the person
-console.log(persons.map( elt =>elt.name[0].toUpperCase()))
+console.log(persons.map( elt =>elt.name[0].toUpperCase()));
 
 //Q3
-console.log(persons.map( elt =>elt.name[0].toUpperCase()))
+console.log(persons.map(( elt,i,array) => elt.name[i]));
+
+
+//Q4
+
 
 /*********************************************/
 
