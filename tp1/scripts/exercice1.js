@@ -93,6 +93,20 @@ console.log(myMap(persons, elt => capitalize(elt.name)));
 /********** EXERCICE 3 ***********************/
 console.log(` *** EXERCICE 3 *** `);
 
+console.log(` Q1`)
+
+const ages = persons.map( person => person.age );
+console.log(ages);
+const maxAge = Math.max(...ages);
+console.log(maxAge);
+const timoStr = 'timoleon';
+const timoArray = [...timoStr];  
+console.log(timoArray);                       
+const newTimoStr = timoArray.join('-');
+console.log(newTimoStr);
+
+console.log(` Q2`)
+
 
 /*********************************************/
 
