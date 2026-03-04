@@ -105,7 +105,15 @@ console.log(timoArray);
 const newTimoStr = timoArray.join('-');
 console.log(newTimoStr);
 
-console.log(` Q2`)
+ //Q2
+ /**
+  * @param s(sting)
+  */
+ const shiftCodePoint=n =>
+     n.codePointAt(0)
+
+ console.log(`Q2 -  shiftCodePoint(m) : ${ shiftCodePoint("m")}`)
+
 
 
 /*********************************************/
