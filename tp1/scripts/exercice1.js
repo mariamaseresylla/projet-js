@@ -76,14 +76,14 @@ console.log(persons.map( elt =>elt.name[0].toUpperCase()+ elt.name.substring(1))
  * @param liste(array) 
  * @param func(function)
  */
-const myMap=(liste,func()) =>{
+const myMap=(liste,func) =>{
     let res=[];
     for (let elt of liste)
-        res.push( elt.func() )}
-     
+        res.push( func(elt) )
+    return res ;}
 
 //5.2
-console.log(`Q5.2 - myMap(persons,) : ${myMap(persons, capitalize(persons.name))}`);
+console.log(myMap(persons, elt => capitalize(elt.name)));
 
 
 
