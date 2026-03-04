@@ -54,8 +54,16 @@ console.log(persons.map( elt =>elt.name[0].toUpperCase()));
 console.log(persons.map(( elt,i,array) => elt.name[i]));
 
 
-//Q4
+//Q4.1
+/**
+ * the string equivalent to that passed
+ *  as a parameter but whose first character is in uppercase 
+ *@param x(sring)
+ *@return (string) the string equivalent to that passed as a parameter but whose first character is in uppercase.
+ */
+const capitalize=  x => x[0].toUpperCase()+ x.substring(1)
 
+console.log(`Q4.1 - capitalize(mariama) : ${capitalize("mariama")}`)
 
 /*********************************************/
 
