@@ -65,6 +65,13 @@ const capitalize=  x => x[0].toUpperCase()+ x.substring(1)
 
 console.log(`Q4.1 - capitalize(mariama) : ${capitalize("mariama")}`)
 
+
+//4.2
+
+console.log(persons.map( elt =>elt.name[0].toUpperCase()+ elt.name.substring(1)));
+
+
+
 /*********************************************/
 
 
