@@ -109,8 +109,11 @@ console.log(newTimoStr);
  /**
   * @param s(sting)
   */
- const shiftCodePoint=n =>
-     n.codePointAt(0)
+ const shiftCodePoint=n =>{
+   const c = n.codePointAt(0);
+    
+    return c+9301
+ }
 
  console.log(`Q2 -  shiftCodePoint(m) : ${ shiftCodePoint("m")}`)
 
