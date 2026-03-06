@@ -166,16 +166,20 @@ console.log(multiples(10,[2, 3, 5, 4, 10, 6]))
 
 /********** EXERCICE 5 ***********************/
 console.log(` *** EXERCICE 5 *** `);
- 
+console.log(`Q1`);
 //Q1
- console.log(numbers.forEach(elt=>console.log(elt)));
+ numbers.forEach(elt=>console.log(elt));
 
+ console.log(`Q2`);
+
+ persons.forEach(elt=>console.log(` ${elt.name} a ${elt.age} ans `))
 
 
 
 /*********************************************/
 
 /********** EXERCICE 6 ***********************/
+
 console.log(` *** EXERCICE 6 *** `);
 
 
