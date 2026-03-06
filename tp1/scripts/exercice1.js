@@ -129,6 +129,13 @@ console.log(`Q3`)
 console.log( shiftCodePointList("timoleon"))
 
 
+// Q4
+
+const noms= persons.map(elt =>{
+   const code= [...elt.name].map(elm=>shiftCodePoint(elm))
+ return   String.fromCodePoint( ...code);
+});
+console.log(noms);
 /*********************************************/
 
 
