@@ -117,6 +117,16 @@ console.log(newTimoStr);
 
  console.log(`Q2 -  shiftCodePoint(m) : ${ shiftCodePoint("m")}`)
 
+//Q3
+
+const shiftCodePointList=x => {
+    const tab= [...x];
+    const b=tab.map(elt=> shiftCodePoint(elt));
+    return b;
+}
+   
+console.log(`Q3`)
+console.log( shiftCodePointList("timoleon"))
 
 
 /*********************************************/
