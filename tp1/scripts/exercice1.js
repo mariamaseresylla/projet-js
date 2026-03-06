@@ -118,7 +118,11 @@ console.log(newTimoStr);
  console.log(`Q2 -  shiftCodePoint(m) : ${ shiftCodePoint("m")}`)
 
 //Q3
-
+/**
+ * 
+ * @param  (x)
+ * @returns 
+ */
 const shiftCodePointList=x => {
     const tab= [...x];
     const b=tab.map(elt=> shiftCodePoint(elt));
@@ -146,8 +150,18 @@ console.log(` *** EXERCICE 4 *** `);
 console.log(`Q1`)
 console.log(numbers.map(elt=> elt*10));
 
+//Q2
+console.log(`Q2`)
+/**
+ * 
+ * @param {*} n 
+ * @param {*} l 
+ * @returns 
+ */
+ const multiples=(n ,l)=> l.map(elt=> elt*n);
 
-
+ 
+console.log(multiples(10,[2, 3, 5, 4, 10, 6]))
 /*********************************************/
 
 /********** EXERCICE 5 ***********************/
