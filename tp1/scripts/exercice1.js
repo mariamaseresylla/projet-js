@@ -174,6 +174,13 @@ console.log(`Q1`);
 
  persons.forEach(elt=>console.log(` ${elt.name} a ${elt.age} ans `))
 
+ //Q3
+ const myForEach=(liste,fonc)=>{
+    const c=[];
+    for (let i in liste){
+        const elem= liste[i]
+        fonc(elem)}
+ }
 
 
 /*********************************************/
