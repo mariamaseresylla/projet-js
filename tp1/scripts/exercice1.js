@@ -142,7 +142,7 @@ console.log(noms);
 /********** EXERCICE 4 ***********************/
 console.log(` *** EXERCICE 4 *** `);
 
-
+//Q1
 console.log(`Q1`)
 console.log(numbers.map(elt=> elt*10));
 
