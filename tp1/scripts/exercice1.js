@@ -189,6 +189,10 @@ console.log(`Q1`);
 
 console.log(` *** EXERCICE 6 *** `);
 
+console.log(`Q1`);
+console.log(numbers.filter(elt=>(elt<5)));
+
+const createAcronym= phrase =>
 
 /*********************************************/
 
