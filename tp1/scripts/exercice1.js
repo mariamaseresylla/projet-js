@@ -166,6 +166,11 @@ console.log(multiples(10,[2, 3, 5, 4, 10, 6]))
 
 /********** EXERCICE 5 ***********************/
 console.log(` *** EXERCICE 5 *** `);
+ 
+//Q1
+ console.log(numbers.forEach(elt=>console.log(elt)));
+
+
 
 
 /*********************************************/
