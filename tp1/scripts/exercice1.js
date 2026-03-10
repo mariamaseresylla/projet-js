@@ -207,6 +207,15 @@ console.log(`Q3 createAcronym(phrase):${createAcronym('formations en informatiqu
 /********** EXERCICE 7 ***********************/
 console.log(` *** EXERCICE 7 *** `);
 
+/**
+ * 
+ * @param {*} phrase 
+ * @returns 
+ */
+const nbLetter=phrase=> phrase.split(' ').reduce((previous, elem)=> previous+elem.length,0);
+console.log(`Q1 nbLetter(phrase):${nbLetter('formations en informatique de lille')}`)
+
+const max=(a,b)=> a > b ? a : b;
 
 /*********************************************/
 
