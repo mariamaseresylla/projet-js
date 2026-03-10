@@ -222,14 +222,14 @@ console.log(`Q1 nbLetter(phrase):${nbLetter('formations en informatique de lille
  * @returns 
  */
 const max=(a,b)=> a > b ? a : b;
-console.log(`Q2$max(10,15)`);
+console.log(`Q2  max=(10,15): ${max(10,15)}`);
 /**
  * Results in the largest number of a list of numbers.
  * @param {*} numbers 
  * @returns 
  */
 const maxNumber=numbers=> numbers.reduce((prev,elem)=>max(prev,elem));
-console.log(maxNumber([1,9,214,200]));
+console.log(`Q2  maxNumber([1,9,214,200]): ${maxNumber([1,9,214,200])}`);
 /*********************************************/
 
 
