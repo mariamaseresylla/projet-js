@@ -11,7 +11,12 @@
  */
 const init = () => {
   // création et ajout des images dans #mur
-
+   const mur = document.getElementById("mur");
+    dataImages.forEach(data => {
+      const img = createImage(data);
+      img.addEventListener("mouseover", details);
+      mur.appendChild(img);
+    });
   // gestion de #filtre
   const filtre = document.getElementById('filtre');
   filtre.value = '';
