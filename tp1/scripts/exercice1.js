@@ -272,7 +272,14 @@ const lesReponses = [
                   {nom : 'Frodo', present : 'oui'},
                   {nom : 'Timo Leon', present : 'non'},
                  ];
+const participants=(lesInvites,reponses)=>{
+    const nonParticipants = reponses
+        .filter(rep => rep.present === 'non')
+        .map(rep => rep.nom);
 
+    return lesInvites.filter(nom => !nonParticipants.includes(nom));
+}
+console.log(participants(lesInvites, lesReponses));
 /*********************************************/
 
 /********** EXERCICE 9 ***********************/
