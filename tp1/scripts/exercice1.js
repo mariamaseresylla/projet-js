@@ -192,8 +192,15 @@ console.log(` *** EXERCICE 6 *** `);
 console.log(`Q1`);
 console.log(numbers.filter(elt=>(elt<5)));
 
-const createAcronym= phrase =>
+const createAcronym= phrase =>{
+    const phraseSplit= phrase.split(' ');
+    const filterPhrase= phraseSplit.filter(elt=>elt.length>3)
+    const res= filterPhrase.map(elt=> elt[0].toUpperCase())
+    return res.join('');
+}
 
+
+console.log(`Q3 createAcronym(phrase):${createAcronym('formations en informatique de lille')}`)
 /*********************************************/
 
 
