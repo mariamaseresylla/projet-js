@@ -230,6 +230,34 @@ console.log(`Q2  max=(10,15): ${max(10,15)}`);
  */
 const maxNumber=numbers=> numbers.reduce((prev,elem)=>max(prev,elem));
 console.log(`Q2  maxNumber([1,9,214,200]): ${maxNumber([1,9,214,200])}`);
+
+
+//Q3
+/**
+ * Results in the largest number of a list of numbers. but with math.max
+ * @param {*} numbers2 
+ * @returns 
+ */
+const maxNumber2= numbers2=>Math.max(...numbers2);
+console.log(`Q3  maxNumber2([1,9,214,200]): ${maxNumber2([1,9,214,200])}`);
+
+
+//Q4
+/**
+ * 
+ * @param  {...any} nombre 
+ * @returns 
+ */
+const sum= (...nombre)=>nombre.reduce((previous,elem)=> previous+ elem,0);
+
+console.log(`Q4  sum(): ${sum()}`);
+console.log(`Q4  sum(1,2): ${sum(1,2)}`);
+console.log(`Q4  sum(1,2,3,4,5): ${sum(1,2,3,4,5)}`);
+
+
+
+
+
 /*********************************************/
 
 
