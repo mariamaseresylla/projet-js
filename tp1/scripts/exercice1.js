@@ -206,7 +206,7 @@ console.log(`Q3 createAcronym(phrase):${createAcronym('formations en informatiqu
 
 /********** EXERCICE 7 ***********************/
 console.log(` *** EXERCICE 7 *** `);
-
+//Q1
 /**
  * 
  * @param {*} phrase 
@@ -214,9 +214,22 @@ console.log(` *** EXERCICE 7 *** `);
  */
 const nbLetter=phrase=> phrase.split(' ').reduce((previous, elem)=> previous+elem.length,0);
 console.log(`Q1 nbLetter(phrase):${nbLetter('formations en informatique de lille')}`)
-
+//Q2
+/**
+ * 
+ * @param {*} a 
+ * @param {*} b 
+ * @returns 
+ */
 const max=(a,b)=> a > b ? a : b;
-
+console.log(`Q2$max(10,15)`);
+/**
+ * Results in the largest number of a list of numbers.
+ * @param {*} numbers 
+ * @returns 
+ */
+const maxNumber=numbers=> numbers.reduce((prev,elem)=>max(prev,elem));
+console.log(maxNumber([1,9,214,200]));
 /*********************************************/
 
 
