@@ -6,29 +6,31 @@ export default class Animation {
   canvas
   ball
   context
-  requete_anim
-  constructor(canvas,ball){
+  animationRequest
+  constructor(canvas){
     this.context= canvas.getContext("2d")
     this.canvas= canvas;
-    this.ball=ball;
-    this.requete_anim= null
+    this.ball= new Ball(50,50);
+    this.animationRequest= null
 
   }
 
   /* start the animation or stop it if previously running */
   startAndStop() {
-    if (this.requete_anim){
-      window.cancelAnimationFrame(this.requete_anim);
+    if (this.animationRequest){
+      window.cancelAnimationFrame(this.animationRequest);
+      this.animationRequest=null
     }
-    this.animate()
+    else{
+      this.animate()
+    }
   }
 
   animate(){
-    context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-    this.ball.move();
+    this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+    this.ball.move(this.canvas);
     this.ball.draw(this.context);
-    context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-    this.requete_anim =window.requestAnimationFrame(()=>animate);
+    this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
     
   }
