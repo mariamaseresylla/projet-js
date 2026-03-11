@@ -6,15 +6,21 @@ import ballImgSrc from './assets/images/ball.png';
 export default class Ball {
 
 	static BALL_WIDTH = 48;
-
-  constructor() {
+  #deltaX;
+  #deltaY;
+  #image
+  constructor(x,y) {
     // A COMPLETER...
     this.image = this.#createImage(ballImgSrc);
+    this.x=x;
+    this.y=y;
+    this.#deltaX=+3
+    this.#deltaY=-2
   }
 
   /* draw this ball, using the given drawing 2d context */
   draw(context) {
-    alert('vous devez coder la méthode draw() de Ball');
+    ;
   }
 
 
