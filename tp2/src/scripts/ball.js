@@ -6,21 +6,21 @@ import ballImgSrc from './assets/images/ball.png';
 export default class Ball {
 
 	static BALL_WIDTH = 48;
-  #deltaX;
-  #deltaY;
-  #image
-  constructor(x,y) {
+  image
+  constructor(x,y,deltaX=3,deltaY=-2) {
     // A COMPLETER...
     this.image = this.#createImage(ballImgSrc);
     this.x=x;
     this.y=y;
-    this.#deltaX=+3
-    this.#deltaY=-2
+    this.deltaX=deltaX
+    this.deltaY=deltaY
+    this.image.height=Ball.BALL_WIDTH;
+    this.image.width= Ball.BALL_WIDTH;
   }
 
   /* draw this ball, using the given drawing 2d context */
   draw(context) {
-    ;
+    context.drawImage(this.image,this.x,this.y)
   }
 
 
@@ -36,5 +36,8 @@ export default class Ball {
   get height() {
     return this.image.height;
   }
+
+
+  move(canvas){}
 
 }
