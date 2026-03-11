@@ -38,6 +38,16 @@ export default class Ball {
   }
 
 
-  move(canvas){}
+  move(canvas){
+    if (this.x+ this.deltaX+Ball.BALL_WIDTH> canvas.width){
+        this.deltaX= -this.deltaX;
+    }
+    if(this.y+this.deltaY+Ball.BALL_WIDTH>canvas.height){
+        this.deltaY= -this.deltaY;
+    }
+    this.x+= this.deltaX;
+    his.y+= this.deltaY;
+    
+  }
 
 }
