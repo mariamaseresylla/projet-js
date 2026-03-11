@@ -17,14 +17,18 @@ export default class Animation {
 
   /* start the animation or stop it if previously running */
   startAndStop() {
-    // à définir
+    if (this.requete_anim){
+      window.cancelAnimationFrame(this.requete_anim);
+    }
+    this.animate()
   }
 
   animate(){
     context.clearRect(0, 0, this.canvas.width, this.canvas.height);
     this.ball.move();
     this.ball.draw(this.context);
-    this.requete_anim =window.requestAnimationFrame(animateBall);
+    context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+    this.requete_anim =window.requestAnimationFrame(()=>animate);
 
     
   }
