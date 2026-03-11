@@ -13,10 +13,10 @@ const init = () => {
   const ball = new Ball(50,50);
   document.getElementById("stopStartBall").addEventListener("click", () => ball.draw(canvas.getContext('2d'))  );
 
-  /* décommenter les deux lignes suivantes à partir la question Ex1 Q4
+  //décommenter les deux lignes suivantes à partir la question Ex1 Q4
   const animation = new Animation(canvas);
   document.getElementById("stopStartBall").addEventListener("click", () => animation.startAndStop()  );
-  */
+
 }
 
 window.addEventListener("DOMContentLoaded",init);
