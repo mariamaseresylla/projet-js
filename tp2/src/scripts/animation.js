@@ -10,7 +10,7 @@ export default class Animation {
   constructor(canvas){
     this.context= canvas.getContext("2d")
     this.canvas= canvas;
-    this.ball= new Ball(50,50);
+    this.balls= new Array();
     this.animationRequest= null
 
   }
@@ -28,10 +28,29 @@ export default class Animation {
 
   animate(){
     this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-    this.ball.move(this.canvas);
-    this.ball.draw(this.context);
+    this.balls.map(elt => elt.move(this.canvas));
+    this.balls.map(elt=>elt.draw(this.context));
     this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
     
+  }
+/**choose   */
+  alea(n){
+    return Math.floor( Math.random()*n);
+  }
+  inRange(min,max){
+   let val = Math.floor(Math.random() * (max - min)) + min;
+    if (val >= 0) val += 1;
+    return val;
+  }
+
+  addBall(){
+    const newX= this.alea(this.canvas.width);
+    const newY=this.alea(this.canvas.height);
+    const newDeltaX=this.alea(5)
+    const newDeltaY= this.alea(-5)
+
+    this.balls.push(new Ball(newX,newY,))
+
   }
 }
