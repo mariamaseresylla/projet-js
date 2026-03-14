@@ -28,8 +28,7 @@ export default class Animation {
 
   animate(){
     this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-    this.balls.map(elt => elt.move(this.canvas));
-    this.balls.map(elt=>elt.draw(this.context));
+    this.balls.forEach(elt => {elt.move(this.canvas);elt.draw(this.context)});
     this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
     
