@@ -21,7 +21,7 @@ export default class Ball {
     const x1=this.x
     const  y1 =this.y
     const  x2=this.x+ Ball.BALL_WIDTH
-    const  y2= this.y+Ball.BALL_WIDTH
+    const  y2= this.y+Ball.BALL_WIDTH 
     const  obsX1 =collision.x 
     const  obsY1=collision.y
     const  obsX2=collision.x+collision.width
