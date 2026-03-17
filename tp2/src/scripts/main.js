@@ -20,10 +20,11 @@ const init = () => {
   const animation = new AnimationWithObstacle(canvas,obstacle);
   document.getElementById("stopStartBall").addEventListener("click", () => animation.startAndStop()  );
   document.getElementById("addBall").addEventListener("click",()=>animation.addBall())
+  window.addEventListener('keydown', animation.keyDownActionHandler.bind(animation));
+  window.addEventListener('keyup', animation.keyUpActionHandler.bind(animation));
 }
 
 window.addEventListener("DOMContentLoaded",init);
-
 
 //
 console.log('le bundle a été généré');
