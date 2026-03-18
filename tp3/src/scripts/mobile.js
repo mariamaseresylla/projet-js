@@ -8,8 +8,7 @@ export default class Mobile{
         this.y=y;
         this.deltaX= deltaX;
         this.deltaY= deltaY;
-        this.image=this.createImage(this.imgSrc)
-        this.moving=false;
+       
     }
      /* draw , using the given drawing 2d context */
     draw(context){

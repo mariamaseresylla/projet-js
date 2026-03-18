@@ -7,10 +7,10 @@ import Game from './game.js';
 const init = () => {
    const canvas = document.getElementById("playfield");
    const game = new Game(canvas);
+   document.getElementById("stopAndStartGame").addEventListener("click", () => game.startAndStop()  );
 
-   alert('Complétez la fonction init(), la classe Game et les autres classes demandée');
 }
-
+//window.addEventListener("DOMContentLoaded",init);
 init();
 
 //

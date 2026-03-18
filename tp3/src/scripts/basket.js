@@ -1,9 +1,11 @@
 import Mobile from "./mobile";
-import basketImage from 'src/scripts/assets/images/basket.png';
+import basketImage from './assets/images/basket.png';
+
 export default class Basket extends Mobile{
     constructor(x,y, deltaX=0,deltaY=0){
         super(x,y, deltaX,deltaY);
-        this.image=super.createImage(basketImage)
+        this.image=this.createImage(basketImage)
+         this.moving=null;
     }
 
     moveLeft() {              

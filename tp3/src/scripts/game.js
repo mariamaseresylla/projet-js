@@ -1,4 +1,5 @@
-
+import Mobile from "./mobile";
+import Basket from "./basket" 
 export default class Game {
 
    #canvas;
@@ -10,6 +11,8 @@ export default class Game {
       this.eggList=[];
       this.rocketList=[];
       this.score=0;
+      this.animationRequest=null;
+      this.context= canvas.getContext("2d")
       // à compléter
    }
 
@@ -31,7 +34,6 @@ export default class Game {
 
    animate(){
       this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
-      this.basket.move(this.canvas);
       this.basket.draw(this.context);
       this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
