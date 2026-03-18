@@ -16,7 +16,7 @@ const init = () => {
  // document.getElementById("stopStartBall").addEventListener("click", () => ball.draw(canvas.getContext('2d'))  );
 
   //décommenter les deux lignes suivantes à partir la question Ex1 Q4
-  const obstacle= new Obstacle(100,100, 200,50)
+  const obstacle= new Obstacle(80,80, 100,50)
   const animation = new AnimationWithObstacle(canvas,obstacle);
   document.getElementById("stopStartBall").addEventListener("click", () => animation.startAndStop()  );
   document.getElementById("addBall").addEventListener("click",()=>animation.addBall())

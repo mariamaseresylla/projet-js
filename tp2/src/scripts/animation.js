@@ -44,8 +44,8 @@ export default class Animation {
   }
 
   addBall(){
-    const newX= this.alea(this.canvas.width);
-    const newY=this.alea(this.canvas.height);
+    const newX= this.alea(this.canvas.width-Ball.BALL_WIDTH);
+    const newY=this.alea(this.canvas.height-Ball.BALL_WIDTH);
     const newDeltaX=this.alea(5)
     const newDeltaY= this.alea(-5)
 
