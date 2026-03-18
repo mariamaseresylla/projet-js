@@ -1,11 +1,15 @@
+//import ballImgSrc from './assets/images/ball.png';
+
 export default class Mobile{
     static MOBILE_WIDTH = 48;
+    imgSrc;
     constructor(x,y, deltaX=0,deltaY=0){
         this.x=x;
         this.y=y;
         this.deltaX= deltaX;
         this.deltaY= deltaY;
-        this.image=this.#createImage(ballImgSrc)
+        this.image=this.createImage(this.imgSrc)
+        this.moving=false;
     }
      /* draw , using the given drawing 2d context */
     draw(context){
@@ -25,7 +29,7 @@ export default class Mobile{
     }
 
      /* crée l'objet Image à utiliser  */
-    #createImage(imageSource) {
+    createImage(imageSource) {
 	   const newImg = new Image();
   	   newImg.src = imageSource;
   	return newImg;

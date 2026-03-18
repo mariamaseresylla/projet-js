@@ -6,6 +6,10 @@ export default class Game {
 
    constructor(canvas) {
       this.#canvas = canvas;
+      this.basket= new Basket((this.#canvas.width /2),(this.#canvas.height)/2);
+      this.eggList=[];
+      this.rocketList=[];
+      this.score=0;
       // à compléter
    }
 
@@ -14,8 +18,28 @@ export default class Game {
       return this.#canvas;
    }
 
+  
+   startAndStop() {
+      if (this.animationRequest){
+         window.cancelAnimationFrame(this.animationRequest);
+         this.animationRequest=null;
+    }
+      else{
+         this.animate()
+    }
+  }
+
+   animate(){
+      this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+      this.basket.move(this.canvas);
+      this.basket.draw(this.context);
+      this.animationRequest =window.requestAnimationFrame(()=>this.animate());
+
+    
+  }
+   }
    // à compléter
-}
+
 
 
 
