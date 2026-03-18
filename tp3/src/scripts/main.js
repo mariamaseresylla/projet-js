@@ -8,7 +8,8 @@ const init = () => {
    const canvas = document.getElementById("playfield");
    const game = new Game(canvas);
    document.getElementById("stopAndStartGame").addEventListener("click", () => game.startAndStop()  );
-
+   window.addEventListener('keydown', game.keyDownActionHandler.bind(game));
+   window.addEventListener('keyup', game.keyUpActionHandler.bind(game));
 }
 //window.addEventListener("DOMContentLoaded",init);
 init();

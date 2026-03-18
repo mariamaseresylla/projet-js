@@ -22,4 +22,21 @@ export default class Basket extends Mobile{
         this.x = Math.max(0, Math.min(box.width - this.width, this.x + this.deltaX));
         this.y = Math.max(0, Math.min(box.height - this.height, this.y + this.deltaY));
     }
+    stopMoving() {
+        this.deltaX = 0;
+        this.deltaY = 0; 
+    }
+    handleMoveKeys(keyManager) {
+        this.stopMoving();    
+        if (keyManager.left)  
+            this.moveLeft();
+        if (keyManager.right) 
+            this.moveRight();
+        if (keyManager.up){
+            this.moveUp();
+        } 
+        if (keyManager.down){
+            this.moveDown();
+        } 
+    }
 }

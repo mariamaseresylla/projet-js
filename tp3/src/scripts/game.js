@@ -1,5 +1,6 @@
 import Mobile from "./mobile";
 import Basket from "./basket" 
+import KeyManager from './keyManager';
 export default class Game {
 
    #canvas;
@@ -13,6 +14,7 @@ export default class Game {
       this.score=0;
       this.animationRequest=null;
       this.context= canvas.getContext("2d")
+      this.keyManager = new KeyManager();
       // à compléter
    }
 
@@ -34,10 +36,34 @@ export default class Game {
 
    animate(){
       this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+      this.basket.handleMoveKeys(this.keyManager)
       this.basket.draw(this.context);
       this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
     
+  }
+  
+    keyDownActionHandler(event) {
+     switch (event.key) {
+         case "ArrowLeft":
+         case "Left":
+             this.keyManager.leftPressed();
+             break;
+         case "ArrowRight":
+         case "Right":
+             this.keyManager.rightPressed();
+             break;
+        case "ArrowUp": 
+        case "Up":
+             this.keyManager.upPressed(); 
+             break;
+        case "ArrowDown": 
+        case "Down":
+            this.keyManager.downPressed();
+             break;
+         default: return;
+     }
+     event.preventDefault();
   }
    }
    // à compléter
