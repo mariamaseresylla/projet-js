@@ -40,8 +40,8 @@ export default class Mobile{
     collisionWith(collision){
     const x1=this.x
     const  y1 =this.y
-    const  x2=this.x+ Mobile.MOBILE_WIDTH
-    const  y2= this.y+Mobile.MOBILE_WIDTH
+    const  x2=this.x+ this.width;
+    const  y2= this.y + this.height;
     const  obsX1 =collision.x 
     const  obsY1=collision.y
     const  obsX2=collision.x+collision.width

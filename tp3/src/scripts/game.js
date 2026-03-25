@@ -116,7 +116,7 @@ export default class Game {
       
         }
       removeEggs(){
-         this.eggList.filter(egg=>egg.y<this.#canvas.height)
+           this.eggList =this.eggList.filter(egg=>egg.y<this.#canvas.height)
       }
 
        addRocket(){
@@ -126,7 +126,7 @@ export default class Game {
       
         }
       removeRocket(){
-         this.rocketList.filter(rocket=>rocket.x<this.#canvas.width)
+         this.rocketList= this.rocketList.filter(rocket=>rocket.x<this.#canvas.width)
       }
       updateScore(){
        const  scoreElem=document.getElementById("score");
