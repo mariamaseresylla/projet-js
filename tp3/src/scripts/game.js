@@ -16,7 +16,7 @@ export default class Game {
       this.animationRequest=null;
       this.context= canvas.getContext("2d")
       this.keyManager = new KeyManager();
-      this.time= setInterval(()=> this.addEgg(),1000)
+      this.time= setInterval(()=> this.addEgg(),1000);
       // à compléter
    }
 
@@ -41,6 +41,8 @@ export default class Game {
       this.basket.handleMoveKeys(this.keyManager)
       this.basket.move(this.#canvas); 
       this.basket.draw(this.context);
+      this.basket.handleMoveKeys(this.keyManager);
+      this.eggList= this.eggList.filter(elem=> ! elem.collisionWith(this.basket));
       this.eggList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
       this.animationRequest =window.requestAnimationFrame(()=>this.animate());
       this.removeEggs();
@@ -97,7 +99,7 @@ export default class Game {
       addEgg(){
        const egg= new Egg(0,0);
           const newX= this.alea(this.#canvas.width - egg.width);
-          this.eggList.push(new Egg(newX,0));
+          this.eggList.push(new Egg(newX,0));  
       
         }
       removeEggs(){
