@@ -1,6 +1,7 @@
 import Mobile from "./mobile";
 import Basket from "./basket" 
 import KeyManager from './keyManager';
+import Egg from "./egg";
 export default class Game {
 
    #canvas;
@@ -36,9 +37,11 @@ export default class Game {
 
    animate(){
       this.context.clearRect(0, 0, this.#canvas.width, this.#canvas.height);
+      if (Math.random() < 0.01) this.addEgg();
       this.basket.handleMoveKeys(this.keyManager)
-       this.basket.move(this.#canvas); 
+      this.basket.move(this.#canvas); 
       this.basket.draw(this.context);
+      this.eggList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
       this.animationRequest =window.requestAnimationFrame(()=>this.animate());
 
     
@@ -88,6 +91,14 @@ export default class Game {
          }
          event.preventDefault();
       }
+       alea(n){
+       return Math.floor( Math.random()*n);
+      }
+       addEgg(){
+          const newX= this.alea(this.#canvas.width);
+          this.eggList.push(new Egg(newX,0))
+      
+        }
       }
    // à compléter
 
