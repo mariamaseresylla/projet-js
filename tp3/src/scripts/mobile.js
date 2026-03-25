@@ -15,10 +15,10 @@ export default class Mobile{
          context.drawImage(this.image,this.x,this.y)
     }
     move(canvas){
-        if (this.x+ this.deltaX+Mobile.MOBILE_WIDTH>= canvas.width|| this.x +this.deltaX<0){
+        if (this.x+ this.deltaX>= canvas.width|| this.x +this.deltaX<0){
             this.deltaX= -this.deltaX;
         }
-        if(this.y+this.deltaY+Mobile.MOBILE_WIDTH>=canvas.height || this.y+this.deltaY<0){
+        if(this.y+this.deltaY>=canvas.height || this.y+this.deltaY<0){
             this.deltaY= -this.deltaY;
         }
         this.x+= this.deltaX;

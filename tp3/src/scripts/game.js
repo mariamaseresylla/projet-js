@@ -2,6 +2,7 @@ import Mobile from "./mobile";
 import Basket from "./basket" 
 import KeyManager from './keyManager';
 import Egg from "./egg";
+import Rocket from  './rocket';
 export default class Game {
 
    #canvas;
@@ -17,6 +18,7 @@ export default class Game {
       this.context= canvas.getContext("2d")
       this.keyManager = new KeyManager();
       this.time= setInterval(()=> this.addEgg(),1000);
+      this.time2= setInterval(()=> this.addRocket(),1000);
       // à compléter
    }
 
@@ -43,12 +45,18 @@ export default class Game {
       this.basket.draw(this.context);
       this.basket.handleMoveKeys(this.keyManager);
       this.eggList= this.eggList.filter(elem=> ! elem.collisionWith(this.basket));
+      this.eggList= this.eggList.filter(egg=> ! this.rocketList.some(rocket=>rocket.collisionWith(egg)));
       this.eggList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
-      this.animationRequest =window.requestAnimationFrame(()=>this.animate());
+      this.updateScore()
+      this.rocketList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
+      this.rocketList= this.rocketList.filter(elem=> ! elem.collisionWith(this.basket));
       this.removeEggs();
-    
-  }
+      this.removeRocket();
+      this.animationRequest =window.requestAnimationFrame(()=>this.animate());
+      
   
+  }
+     
     keyDownActionHandler(event) {
      switch (event.key) {
          case "ArrowLeft":
@@ -105,7 +113,34 @@ export default class Game {
       removeEggs(){
          this.eggList.filter(egg=>egg.y<this.#canvas.height)
       }
+
+       addRocket(){
+       const rocket= new Rocket(0,0);
+          const newY= this.alea(this.#canvas.height - rocket.height);
+          this.rocketList.push(new Rocket(0,newY));  
+      
+        }
+      removeRocket(){
+         this.rocketList.filter(rocket=>rocket.x<this.#canvas.width)
       }
+      updateScore(){
+       const  scoreElem=document.getElementById("score");
+   
+         this.eggList.forEach(egg=>{
+            if (egg.collisionWith(this.basket)){
+
+               this.score+=100;
+               scoreElem.textContent= this.score;
+            }
+         })
+
+            
+      }
+
+
+      }
+
+
    // à compléter
 
 
