@@ -8,11 +8,11 @@ const init = () => {
    const canvas = document.getElementById("playfield");
    const game = new Game(canvas);
    document.getElementById("stopAndStartGame").addEventListener("click", () => game.startAndStop()  );
-   window.addEventListener('keydown', game.keyDownActionHandler.bind(game));
-   window.addEventListener('keyup', game.keyUpActionHandler.bind(game));
+   window.addEventListener('keydown',(e) =>  game.keyDownActionHandler(e));
+   window.addEventListener('keyup',(e) =>  game.keyUpActionHandler(e))
 }
-//window.addEventListener("DOMContentLoaded",init);
-init();
+window.addEventListener("DOMContentLoaded",init);
+//init();
 
 //
 console.log('le bundle a été généré');
