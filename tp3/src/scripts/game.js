@@ -17,8 +17,7 @@ export default class Game {
       this.animationRequest=null;
       this.context= canvas.getContext("2d")
       this.keyManager = new KeyManager();
-      this.time= setInterval(()=> this.addEgg(),1000);
-      this.time2= setInterval(()=> this.addRocket(),1000);
+      this.life=3;
       // à compléter
    }
 
@@ -34,26 +33,32 @@ export default class Game {
          this.animationRequest=null;
     }
       else{
+         this.time = setInterval(() => this.addEgg(), 1000);
+         this.time2 = setInterval(() => this.addRocket(), 1000);
          this.animate()
     }
   }
 
    animate(){
       this.context.clearRect(0, 0, this.#canvas.width, this.#canvas.height);
+      //Basket
       this.basket.handleMoveKeys(this.keyManager)
       this.basket.move(this.#canvas); 
       this.basket.draw(this.context);
-      this.basket.handleMoveKeys(this.keyManager);
-      this.eggList= this.eggList.filter(elem=> ! elem.collisionWith(this.basket));
-      this.eggList= this.eggList.filter(egg=> ! this.rocketList.some(rocket=>rocket.collisionWith(egg)));
-      this.eggList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
-      this.updateScore()
-      this.rocketList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
-      this.rocketList= this.rocketList.filter(elem=> ! elem.collisionWith(this.basket));
+      //eggs
+      this.eggList.forEach(egg => {egg.move(this.#canvas);egg.draw(this.context)});
+      this.updateScore();
       this.removeEggs();
+      this.eggList= this.eggList.filter(elem=> ! elem.collisionWith(this.basket));
+      //this.eggList= this.eggList.filter(egg=> ! this.rocketList.some(rocket=>rocket.collisionWith(egg)));
+     
+     //Rocket
+      this.rocketList.forEach(elt => {elt.move(this.#canvas);elt.draw(this.context)});
+      this.removeScore();
       this.removeRocket();
+      this.rocketList= this.rocketList.filter(elem=> ! elem.collisionWith(this.basket));
       this.animationRequest =window.requestAnimationFrame(()=>this.animate());
-      
+     
   
   }
      
@@ -136,7 +141,21 @@ export default class Game {
 
             
       }
-
+      removeScore(){
+         const  scoreElem=document.getElementById("score");
+         const lifes= document.getElementById("life")
+         this.rocketList.forEach(rocket=>{
+            if ( rocket.collisionWith(this.basket)){
+                  this.score-=500;
+                  scoreElem.textContent= this.score;
+                  this.life--;
+                  lifes.textContent=this.life;
+                  if (this.life <= 0) {
+                  this.startAndStop(); 
+                  alert("Game Over !"); 
+         }
+            }});
+      }
 
       }
 
