@@ -30,3 +30,34 @@ tp3$  npm run dev-server
 
 Expliquez ici comment exécuter votre projet. Vous pouvez également ajouter toute précision utile sur votre travail.
 
+Dans le dossier `tp3/` :
+```bash
+npm install
+```
+
+## Produire le bundle
+
+Pour générer le bundle en mode développement :
+```bash
+npm run build
+```
+```bash
+npm run dev-server
+```
+Pour lancer le serveur de développement avec rechargement automatique :
+```bash
+npm run start
+```
+## Exécuter le projet
+
+Ouvrir le fichier `dist/index.html` dans un navigateur, ou accéder à `http://localhost:8080` si le serveur de développement est lancé.
+
+## Structure du projet
+
+- `src/scripts/game.js` → classe principale du jeu
+- `src/scripts/mobile.js` → classe de base des mobiles
+- `src/scripts/basket.js` → le panier du joueur
+- `src/scripts/egg.js` → les œufs à attraper
+- `src/scripts/rocket.js` → les fusées à éviter
+- `src/scripts/keyManager.js` → gestion du clavier
+- `src/scripts/main.js` → point d'entrée
