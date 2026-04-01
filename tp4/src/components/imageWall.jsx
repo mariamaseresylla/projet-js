@@ -7,3 +7,4 @@ const ImageWall=()=>{
     <div id= "mur"  >mur d'images</div>
   );
 }
+export default ImageWall;
