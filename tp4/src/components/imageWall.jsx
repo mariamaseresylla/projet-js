@@ -2,9 +2,15 @@ import '../assets/style/murImages.css';
 
 import dataImages from "../data/dataImages.js"
 
-const ImageWall=()=>{
+const ImageWall=(images)=>{
+    const  imgs = images.map(img=> <img
+                                        {...src}
+                                        {...title}
+                                        {... key}
+
+        />)
   return (
-    <div id= "mur"  >mur d'images</div>
+    <div id= "mur"  >imgs </div>
   );
 }
 export default ImageWall;
