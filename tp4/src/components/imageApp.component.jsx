@@ -6,7 +6,7 @@ import ImageWall from "../components/imageWall.jsx";
 const ImageApp = () => {
 
   return (
-    <div> <ImageWall image = {dataImages}>img </ImageWall>
+    <div> <ImageWall images = {dataImages}></ImageWall>
           <ImageDetails> Image details</ImageDetails>
       </div>
   );
