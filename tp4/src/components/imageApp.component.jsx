@@ -10,16 +10,19 @@ const ImageApp = () => {
     setImage(newImage)
     setText(newText)
   }
-  const [filterText, setFilter]= useState('');
+  const [filterText, setFilterText]= useState('');
   return (
     <div> <ImageWall 
             images = {dataImages} 
             imageChange={imageChanged}
+            filterText={filterText}
            ></ImageWall>
           <ImageDetails 
           image={image}
-          texte={texte} >
+          texte={texte} 
           filterText={filterText}
+          setFilterText={setFilterText}>
+          
           </ImageDetails>
       </div>
   );
