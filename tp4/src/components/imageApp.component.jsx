@@ -4,26 +4,28 @@ import dataImages from "../data/dataImages.js"
 import ImageDetails from "../components/imageDetails.jsx";
 import ImageWall from "../components/imageWall.jsx";
 const ImageApp = () => {
-  const [image, setImage] = useState(imageNew);
-  const [texte , setText]= useState(texteNew)
+  const [image, setImage] = useState(dataImages[3].image);
+  const [texte , setText]= useState(dataImages[3].texte)
   ;
+  const imageChanged=(newImage, newText)=>{
+    setImage(newImage)
+    setText(newText)
+        
+}
   return (
     <div> <ImageWall 
             images = {dataImages} 
-            onImageChange={imageChanged}
+            imageChange={imageChanged}
            ></ImageWall>
-          <ImageDetails  >
-           image={image}
-           texte={texte}
+          <ImageDetails 
+          image={image}
+          texte={texte} >
+           
           </ImageDetails>
       </div>
   );
 }
 export default ImageApp;
- const imageChanged=({newImage, newText})=>{
-  setImage(newImage)
-  setText(newText)
-        
-}
+ 
 
  
