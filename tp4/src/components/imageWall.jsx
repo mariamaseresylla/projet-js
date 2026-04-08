@@ -1,6 +1,5 @@
 import '../assets/style/murImages.css';
 
-import dataImages from "../data/dataImages.js"
 
 const ImageWall=({images})=>{
     const  imgs = images.map(img=> <img

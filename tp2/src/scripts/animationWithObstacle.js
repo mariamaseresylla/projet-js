@@ -34,7 +34,7 @@ export default class AnimationWithObstacle extends Animation {
     ctxt.clearRect(0, 0, this.canvas.width, this.canvas.height);
     this.obstacle.handleMoveKeys(this.keyManager);
     this.obstacle.move(this.canvas);
-    this.obstacle.draw(ctxt);
+   
     this.balls.forEach(elem => elem.move(this.canvas));
     this.balls= this.balls.filter(elem=> ! elem.collisionWith(this.obstacle));
     this.balls.forEach(elem=> elem.draw(this.context));
