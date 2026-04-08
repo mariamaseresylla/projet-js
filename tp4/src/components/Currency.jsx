@@ -1,14 +1,14 @@
+//fichier currency.jsx
 import '../assets/style/app.css';
 
-const currency= ({monnaie,euro})=>{
+const Currency= ({code,symbol,rate,euro})=>{
+    const value = euro * rate;
     return (
-        <div  
-        monnaie= {monnaie}
-        euro={monnaie}>
-
+        <div   className="currency">
+            
         </div>
     )
 
 
 }
-export default currency;
+export default Currency;

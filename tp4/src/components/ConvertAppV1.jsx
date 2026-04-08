@@ -1,15 +1,23 @@
+//fichier convertAppV1
+
 import '../assets/style/app.css';
 import currencies from "../data/currencies.js";
+import Currency from "../components/currency.jsx";
+
 import { useState,useEffect } from 'react';
-const converAppV1=()=>{
-    const [euro,setMonnaie]= useState('1');
-    const [currencie, setcurrencies]= useState([]);
+const ConverAppV1=()=>{
+    const [euro,setEuro]= useState('1');
+    const [currenciesList, setcurrencies]= useState([]);
     useEffect(()=>{
-        setcurrencies(currencies)
-    })
+        setcurrencies(currencies);
+    },[])
     return (
-        <div>coucou </div>
+        <div className='convertApp'>coucou
+        <Currency>
+            
+        </Currency>
+             </div>
     )
 }
 
-export default converAppV1;
+export default ConverAppV1;
