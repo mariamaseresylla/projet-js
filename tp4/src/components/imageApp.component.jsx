@@ -5,12 +5,13 @@ import ImageDetails from "../components/imageDetails.jsx";
 import ImageWall from "../components/imageWall.jsx";
 const ImageApp = () => {
   const [image, setImage] = useState(imageNew);
-  const [texte , setText]= unseState(testeNew)
+  const [texte , setText]= useState(texteNew)
   ;
   return (
     <div> <ImageWall images = {dataImages}></ImageWall>
-          <ImageDetails {image} >
-           
+          <ImageDetails  >
+           image={image}
+           texte={texte}
           </ImageDetails>
       </div>
   );
