@@ -8,7 +8,10 @@ const ImageApp = () => {
   const [texte , setText]= useState(texteNew)
   ;
   return (
-    <div> <ImageWall images = {dataImages}></ImageWall>
+    <div> <ImageWall 
+            images = {dataImages} 
+            onImageChange={imageChanged}
+           ></ImageWall>
           <ImageDetails  >
            image={image}
            texte={texte}
@@ -18,5 +21,9 @@ const ImageApp = () => {
 }
 export default ImageApp;
  const imageChanged=({newImage, newText})=>{
-  
- }
+  setImage(newImage)
+  setText(newText)
+        
+}
+
+ 
