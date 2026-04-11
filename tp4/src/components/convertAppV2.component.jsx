@@ -13,30 +13,23 @@ const ConvertAppV2=()=>{
     useEffect(()=>{
         setcurrencies(currencies);
     },[])
-    
-    /* const handleClick=()=>{
-        setEuro(inputRef.current.value|| "0")
-    };*/
-    return (
-        <div className='app'>
-            
-                
-                <div className='currencies'>
-                    {      
-                        currenciesList.map(current=>(
+          
+    const currencyComponents= currenciesList.map(current=>
                         <Currency
                             key= {current.code}
                                 {... current}
-                                euro={parseFloat(euro)||0}
+                                euro={parseFloat(euro)}
                             />
-                        ))
-                        }
-
-                </div>
-            
+                        )
+                        
     
-   
-        </div>
+    return (
+        <div className='app'>
+            <input type='text' value={euro} onChange={e=>setEuro(e.target.value)}/>€
+            {currencyComponents}</div>
+  
+    
+
     )
 }
 
