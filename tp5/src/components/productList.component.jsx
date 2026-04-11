@@ -1,6 +1,6 @@
 import "../assets/style/productList.css"
 
-const ProductList=()=>{
+const ProductList=({addToCart,products,filterText,setFilterText})=>{
     return (
         <div className="productList">
             <h4>Boutique</h4>
