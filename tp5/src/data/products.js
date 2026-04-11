@@ -1,3 +1,19 @@
+import nounours1 from './images/nounours1.jpg';
+import nounours2 from './images/nounours2.jpg';
+import ane from './images/ane.jpg';
+import bulbizarre from './images/bulbizarre.jpg';
+import cochon from './images/cochon.jpg';
+import donkekong from './images/donkekong.jpg';
+import girafe from './images/girafe.jpg';
+import hibou from './images/hibou.jpg';
+import link from './images/link.jpg';
+import nounours3 from './images/nounours3.jpg';
+import panda from './images/panda.jpg';
+import pikachu from './images/pikachu.jpg';
+import poule from './images/poule.jpg';
+import renard from './images/renard.jpg';
+import riolu from './images/riolu.jpg';
+import salameche from './images/salameche.jpg';
 const products = [
    {
       id: 1,
