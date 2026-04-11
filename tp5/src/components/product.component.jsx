@@ -1,6 +1,5 @@
 import "../assets/style/product.css"
 import AddToCart from "./addToCart.component.jsx";
-import products from "../data/products.js"
 const Product=(props)=>{
     return(
         <div className="product">

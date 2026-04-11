@@ -2,7 +2,7 @@ import '../assets/style/app.css';
 import '../assets/style/cart.css';
 import '../assets/style/productList.css';
 import '../assets/style/product.css';
-import Product from "./Product.component.jsx";
+import Product from "./product.component.jsx";
 
 const ForSaleProduct = ({addToCart,products}) => {
     const productComponent=products.map(obj=>
