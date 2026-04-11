@@ -6,13 +6,10 @@ import panierImg from '../assets/images/panier.jpg';
 
 const AddToCart=({addToCart})=>{
     return (
-        <div className="cart">
-            <h4>Panier</h4>
              <img src={panierImg} 
                 alt="ajout" 
                 className="button" 
                 onClick={addToCart} />
-        </div>
     )
 
 }

@@ -1,4 +1,4 @@
-import '../assets/style/product.css';
+
 import '../assets/style/cart.css';
 import poubelle from '../assets/images/poubelle.jpg';
 const ProductInCart = ({id,name, image, quantity,miseAjourQuantity,supprimerdansPanier}) => {

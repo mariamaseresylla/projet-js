@@ -11,7 +11,9 @@ const ProductList=({addToCart,products,filterText,setFilterText})=>{
         <div className="productList">
             <h4>Boutique</h4>
             <ProductFilter filterText={filterText} setFilterText={setFilterText}/>
-            <ForSaleProduct addToCart={addToCart} products={filtrerProduits}/>  
+            <div className="productsZone">
+                <ForSaleProduct addToCart={addToCart} products={filtrerProduits}/>  
+            </div>
             
         </div>
     )

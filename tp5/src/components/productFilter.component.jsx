@@ -1,5 +1,4 @@
-import '../assets/style/productList.css';
-import Product from './product.component.jsx';
+
 const ProductFilter=({filterText,setFilterText})=>{
     return (
     <div className='filter'>
