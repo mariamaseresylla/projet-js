@@ -30,3 +30,37 @@ tp5$  npm run dev-server
 
 Expliquez ici comment exécuter votre projet. Vous pouvez également ajouter toute précision utile sur votre travail.
 
+# TP5 - Boutique React 
+
+## Description
+Une boutique en ligne de peluches développée avec React et Webpack.
+Elle permet de parcourir un catalogue de produits, de les filtrer par nom et de les ajouter à un panier.
+
+## Fonctionnalités
+- Filtrage des produits par nom
+-  Ajout au panier
+-  Modification des quantités dans le panier
+- Suppression d'un article du panier
+-Affichage du poids total et du prix total
+
+## Installation
+```bash
+npm install
+```
+
+## Lancement
+### Mode développement (recommandé)
+```bash
+npm run dev-server
+```
+Puis ouvrir [http://localhost:9000](http://localhost:9000)
+
+### Mode production
+```bash
+npm run build
+```
+Puis ouvrir `dist/index.html`
+
+
+###
+ajout des import dans product.js car les images ne s'ffichaient pas.
