@@ -4,7 +4,7 @@ import '../assets/style/productList.css';
 import '../assets/style/product.css';
 import panierImg from '../assets/images/panier.jpg';
 
-const Cart=({addToCart})=>{
+const AddToCart=({addToCart})=>{
     return (
         <div className="cart">
             <h4>Panier</h4>
@@ -16,4 +16,4 @@ const Cart=({addToCart})=>{
     )
 
 }
-export default Cart;
+export default AddToCart;
