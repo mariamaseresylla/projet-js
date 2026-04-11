@@ -2,7 +2,7 @@ import "../assets/style/productList.css"
 
 const ProductList=()=>{
     return (
-        <div>
+        <div className="productList">
             <h4>Boutique</h4>
             
         </div>

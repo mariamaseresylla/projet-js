@@ -1,6 +1,6 @@
 import TotalCart from "./totalCart.component.jsx";
 import '../assets/style/cart.css';
-import ProductInCart from "./productInCard.component.jsx";
+import ProductInCart from "./productInCart.component.jsx";
 
 const ShoppingCart=({cart,miseAjourQuantity,poidsTotal,prixTotal,supprimerdansPanier} )=>{
     const cartComponents=cart.map(elm=>
