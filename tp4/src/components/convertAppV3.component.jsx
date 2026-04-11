@@ -2,7 +2,7 @@
 import '../assets/style/app.css';
 import currencies from "../data/currencies.js";
 import Currency from "./currency.jsx";
-
+import CurrencyWithInput from './currencyWithInput.jsx'
 
 import { useState,useEffect,useRef } from 'react';
 const ConvertAppV3=()=>{
@@ -18,13 +18,14 @@ const ConvertAppV3=()=>{
                             key= {current.code}
                                 {... current}
                                 euro={parseFloat(euro)}
+                                setEuro={setEuro}
+
                             />
                         )
                         
     
     return (
         <div className='app'>
-            <input type='text' value={euro} onChange={e=>setEuro(e.target.value)}/>€
             {currencyComponents}</div>
   
     

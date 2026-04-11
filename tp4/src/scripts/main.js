@@ -1,7 +1,8 @@
 import { createRoot } from 'react-dom/client';
 //import App from '../components/convertAppV1.component.jsx';
 //import App from '../components/imageApp.component.jsx';
-import App from '../components/convertAppV2.component.jsx';
+// import App from '../components/convertAppV2.component.jsx';
+import App from '../components/convertAppV3.component.jsx';
 
 const bootstrapReact = () => {
     const root = createRoot(document.getElementById('insertReactHere')); 
