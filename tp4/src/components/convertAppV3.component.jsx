@@ -14,7 +14,7 @@ const ConvertAppV3=()=>{
     },[])
           
     const currencyComponents= currenciesList.map(current=>
-                        <Currency
+                        <CurrencyWithInput
                             key= {current.code}
                                 {... current}
                                 euro={parseFloat(euro)}
